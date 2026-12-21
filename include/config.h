@@ -37,3 +37,9 @@ constexpr uint8_t MOTOR_RR_PWM = 23;
 constexpr uint32_t MOTOR_PWM_FREQUENCY = 20000; // 20000 cycles per second (20 kHz)
 constexpr uint8_t MOTOR_PWM_RESOLUTION = 8; // 8-bit resolution for PWM (0-255)
 constexpr uint16_t MOTOR_PWM_MAX_VALUE = (1 << MOTOR_PWM_RESOLUTION) - 1; // Maximum value for PWM based on resolution
+
+//provisional PWM output limit
+constexpr uint8_t MOTOR_PWM_OUTPUT_LIMIT = 80; // Maximum PWM output value for motors (0-255)
+
+//number of motors
+constexpr uint8_t NUM_MOTORS = 4;

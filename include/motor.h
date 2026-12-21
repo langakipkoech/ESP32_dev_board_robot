@@ -11,7 +11,7 @@ enum class MotorID: uint8_t {
 };
 
 //motor harwardware configuration
-struct MotorHardwareConfig {
+struct MotorConfig {
     uint8_t in1Pin;
     uint8_t in2Pin;
     uint8_t pwmPin;
